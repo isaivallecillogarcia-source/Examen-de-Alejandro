@@ -1,0 +1,11 @@
+a,x
+e,z
+i,m
+o,q
+u,w
+b,c
+c,d
+d,f
+r,t
+s,p
+n,l
